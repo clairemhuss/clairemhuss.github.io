@@ -1,0 +1,58 @@
+body {
+  font-family: "Instrument Serif", serif;
+  color: #989CFB;
+  background-color: #222121;
+  padding: 0 5%;
+}
+
+.instrument-serif-regular-italic {
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+ 
+.hero {
+  background-color:	#222121;
+}
+ 
+.bg-cream {
+  background-color: #3E3A6D;
+}
+ 
+.btn-brown {
+  background-color: #989CFB;
+  color: white;
+}
+
+header{
+  text-align: center;
+  color: #CCEC74;
+  padding-top: 40px;
+}
+
+header h1 {
+  font-size: 3.5rem;
+  font-weight: 700;
+}
+
+.top-body {
+  color: #48A2DC;
+}
+
+ul {
+  color: #CFF6FC;
+}
+
+.year-heading {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+ /* command plus question mark here */
+
+.hours {
+  background-colors:
+  text-align:
+  padding:
+}
